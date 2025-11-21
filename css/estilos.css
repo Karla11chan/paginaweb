@@ -116,6 +116,37 @@ h1{
 
 .noticia-u p{
     font-size: 1.3em;
+
+}
+
+#pie-pagina{
+    margin:0.1em;
+    border:0.2em solid black;
+    display:grid;
+    grid-template-columns: (3,1fr);
+    text-align: center;
+    align-items: center;
+}
+
+.contacto{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,1fr);
+    grid-column: 1/2;
+    align-items: center;
+    margin: 0.1em
+}
+.contacto p{
+    grid-column: 1/4;
+    grid-row: 1/2;
+}
+
+.derechos-autor{
+    grid-column: 2/3;
+}
+
+.direccion{
+    grid-column: 3/4;
 }
 
 
